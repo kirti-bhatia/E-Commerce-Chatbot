@@ -1,0 +1,15 @@
+# Ignore database files
+*.db
+
+# Ignore CSV / data files
+*.csv
+
+# Ignore environment files
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
